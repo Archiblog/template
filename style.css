@@ -198,3 +198,11 @@
         font-size: 17px;
       }
     }
+
+.pair-block {
+  margin-bottom: 18px;
+}
+
+.pair-block:last-child {
+  margin-bottom: 0;
+}
